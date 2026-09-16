@@ -11,6 +11,7 @@
 # Shapefiles
 student_sentiment/UoM_road_shapefiles/
 fieldworker_movement/newcastle_upon_tyne_shapefiles/
+fieldworker_movement/north_norfolk_shapefiles/
 # Cached files
 fieldworker_movement/__pycache__/
 # Any excel files
@@ -21,5 +22,5 @@ fieldworker_movement/network_graphs/
 fieldworker_movement/addresses/
 # Shapefile extra stuff
 /student_sentiment/UoM_road_shapefiles/openroads_extracted/
-# Model outputs folder
+# Model outputs folders
 fieldworker_movement/model_outputs/
